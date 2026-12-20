@@ -3,7 +3,7 @@ site:
   start_page: sovereign-ai-201::index.adoc
 content:
   sources:
-    - url: ./content
+    - url: ../content
       branches: HEAD
 ui:
   bundle:
